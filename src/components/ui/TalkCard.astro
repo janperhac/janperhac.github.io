@@ -1,0 +1,40 @@
+---
+import type { CollectionEntry } from "astro:content";
+import Authors from "./Authors.astro";
+import Icon from "./Icon.astro";
+import { formatDate } from "../../utils/adapters";
+
+interface Props {
+    entry: CollectionEntry<"talks">;
+}
+
+const { title, event, venue, date, time, format, invited, author, description, abstract, links, external_url } =
+    Astro.props.entry.data;
+---
+
+<article class="card" data-filter-item>
+    <h3 class="card-title">
+        {external_url ? <a href={external_url} target="_blank" rel="noopener noreferrer">{title}</a> : title}
+    </h3>
+    {author && <Authors names={author} />}
+    <div class="card-venue">
+        <span class={`badge ${invited ? "badge-journal" : "badge-conference"}`}>{format}</span>
+        <cite>{event}</cite>
+    </div>
+    <div class="card-facts">
+        <span><Icon name="Calendar" size={16} /> {[formatDate(date), time].filter(Boolean).join(", ")}</span>
+        <span><Icon name="Institution" size={16} /> {venue}</span>
+    </div>
+    {description && <p class="card-text">{description}</p>}
+    {links.length > 0 && (
+        <p class="card-links">
+            {links.map(({ label, url }) => <a href={url} target="_blank" rel="noopener noreferrer">{label}</a>)}
+        </p>
+    )}
+    {abstract && (
+        <details class="card-details">
+            <summary class="btn btn-sm">Abstract</summary>
+            <p>{abstract}</p>
+        </details>
+    )}
+</article>

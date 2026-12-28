@@ -1,0 +1,15 @@
+---
+interface Props {
+    /** Comma-separated author names. */
+    names: string;
+}
+
+const OWN_NAME = "J. Perháč";
+const authors = Astro.props.names.split(", ");
+---
+
+<p class="card-authors">
+    {authors.map((name, i) => (
+        <Fragment>{i > 0 && ", "}{name === OWN_NAME ? <strong>{name}</strong> : name}</Fragment>
+    ))}
+</p>

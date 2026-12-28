@@ -1,14 +1,31 @@
 ---
-import BaseListing from "../../layouts/BaseListing.astro";
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TalkCard from "../../components/ui/TalkCard.astro";
+import YearFilters from "../../components/ui/YearFilters.astro";
+import { groupByYear } from "../../utils/years";
 import { PAGES } from "../../config";
 
 if (PAGES.talks.isActive === false) {
     return Astro.redirect("/404");
 }
+
+const groups = groupByYear(await getCollection("talks"));
 ---
 
-<BaseListing
-    title={PAGES.talks.title}
-    subtitle={PAGES.talks.subtitle}
-    collection="talks"
-/>
+<BaseLayout title={PAGES.talks.title}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.talks.title}</h1>
+        <p class="page-subtitle">{PAGES.talks.subtitle}</p>
+    </header>
+
+    <YearFilters noun="talks" />
+
+    {groups.map(({ year, items }) => (
+        <section class="year-group" data-year-group={year}>
+            <h2 class="year-heading">{year} <span class="year-count" data-year-count>({items.length})</span></h2>
+            <div class="year-items">{items.map((entry) => <TalkCard entry={entry} />)}</div>
+        </section>
+    ))}
+    <p data-filter-empty hidden>No talks match your filters.</p>
+</BaseLayout>

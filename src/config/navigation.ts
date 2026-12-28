@@ -7,6 +7,6 @@ export const NAV_LINKS: NavLink[] = [
     { href: "/teaching", label: "Teaching", isActive: true },
     { href: "/projects", label: "Projects", isActive: true },
     { href: "/posts", label: "Blog", isActive: false },
-    { href: "/tags", label: "Tags", isActive: true },
+    { href: "/tags", label: "Tags", isActive: false },
     { href: "/cv", label: "CV", isActive: true },
 ];

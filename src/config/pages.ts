@@ -18,12 +18,12 @@ export const PAGES: PagesConfig = {
     },
     talks: {
         title: "Talks & Presentations",
-        subtitle: "Public lectures, colloquia, and conference presentations.",
+        subtitle: "Invited lectures and conference presentations.",
         isActive: true,
     },
     projects: {
         title: "Research & Projects",
-        subtitle: "Open source contributions and technological experiments.",
+        subtitle: "Research grants, educational projects, and tools.",
         isActive: true,
     },
     teaching: {

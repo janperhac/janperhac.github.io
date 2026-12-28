@@ -397,8 +397,8 @@ a:hover,
 }
 
 .social-link svg {
-    width: 28px;
-    height: 28px;
+    width: 24px;
+    height: 24px;
     stroke-width: 1.5px;
     transition: transform 0.2s ease;
 }
@@ -731,6 +731,224 @@ a:hover,
     display: flex;
     flex-direction: column;
     gap: 2rem;
+}
+
+/* Year groups (publications, talks, projects) */
+.year-group {
+    margin-bottom: 2rem;
+}
+
+.year-heading {
+    font-size: 1.2rem;
+    padding-bottom: 0.5rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.year-count {
+    font-size: 0.85rem;
+    font-weight: 500;
+    opacity: 0.7;
+}
+
+.year-items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.card-title a {
+    font-weight: inherit;
+    text-decoration: none;
+}
+
+.card-title a:hover {
+    text-decoration: underline;
+}
+
+.year-items .card-title,
+.teaching-card .card-title {
+    font-size: 1.05rem;
+    margin-bottom: 0.35rem;
+}
+
+.year-items .card-title:not(:has(a)):hover,
+.teaching-card .card-title:not(:has(a)):hover {
+    color: var(--foreground);
+    text-decoration: none;
+}
+
+.card-authors,
+.card-text {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.card-venue {
+    margin: 0.35rem 0;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.card-venue .badge {
+    margin-right: 0.35rem;
+}
+
+.card-facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.25rem;
+    margin: 0.35rem 0;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.card-facts > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.card-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1rem;
+    margin-top: 0.35rem;
+    font-size: 0.85rem;
+}
+
+.card-details {
+    margin-top: 0.5rem;
+}
+
+.card-details summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.card-details summary::-webkit-details-marker {
+    display: none;
+}
+
+.card-details p {
+    margin-top: 0.75rem;
+    font-size: 0.9rem;
+}
+
+/* Badges */
+.badge {
+    --badge: var(--foreground);
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+    color: color-mix(in srgb, var(--badge) 65%, var(--foreground));
+    background: color-mix(in srgb, var(--badge) 14%, transparent);
+}
+
+.badge-journal {
+    --badge: var(--accent);
+}
+
+.badge-conference {
+    --badge: #0f9f76;
+}
+
+.badge-preprint {
+    --badge: #a855f7;
+}
+
+.badge-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0;
+}
+
+.badge-list li {
+    margin: 0;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.filter-control {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.85rem;
+    color: var(--foreground);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
+}
+
+.filter-search {
+    flex: 1 1 14rem;
+}
+
+.filter-year {
+    width: 7rem;
+}
+
+.filters[hidden],
+.year-group[hidden],
+.card[hidden] {
+    display: none;
+}
+
+/* Teaching */
+.teaching-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+    gap: 1rem;
+}
+
+.teaching-card {
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+}
+
+.teaching-institution {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.85rem;
+}
+
+.is-clamped {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.read-more {
+    margin-top: 0.25rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--accent);
+    cursor: pointer;
+}
+
+/* CV */
+.cv-sections h2 {
+    margin-top: 2rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.cv-sections p {
+    margin-bottom: 0.6rem;
 }
 
 /* Pagination */

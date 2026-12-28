@@ -1,6 +1,7 @@
 ---
 import { withBase } from "../../utils/urls";
-import { NAV_LINKS, PAGES } from "../../config";
+import { NAV_LINKS, PAGES, THEME_CONFIG } from "../../config";
+import Icon from "../ui/Icon.astro";
 
 const currentPath = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(/\/$/, ""), "") || "/";
 ---
@@ -34,4 +35,18 @@ const currentPath = Astro.url.pathname.replace(import.meta.env.BASE_URL.replace(
             ))
         }
     </ul>
+    {
+        THEME_CONFIG.lightAndDark && (
+            <button
+                type="button"
+                id="theme-toggle"
+                aria-label="Toggle dark mode"
+                title="Toggle dark mode"
+                class="btn-icon ml-auto shrink-0"
+            >
+                <Icon name="Sun" size={16} class="hidden dark:block" />
+                <Icon name="Moon" size={16} class="block dark:hidden" />
+            </button>
+        )
+    }
 </nav>

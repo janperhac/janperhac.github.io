@@ -16,7 +16,7 @@ if (!cvEntry) {
 }
 
 const { Content } = await render(cvEntry);
-const { name, title, experience = [], education = [] } = cvEntry.data;
+const { interests = [], experience = [], education = [] } = cvEntry.data;
 ---
 
 <BaseLayout title={PAGES.cv.title}>
@@ -26,6 +26,17 @@ const { name, title, experience = [], education = [] } = cvEntry.data;
     </header>
 
     <div class="container-narrow">
+        {
+            interests.length > 0 && (
+                <section class="section">
+                    <h2 class="section-title border-b border-border pb-2">
+                        Research Interests
+                    </h2>
+                    <ul>{interests.map((interest) => <li>{interest}</li>)}</ul>
+                </section>
+            )
+        }
+
         {
             experience.length > 0 && (
                 <section class="section">
@@ -59,7 +70,7 @@ const { name, title, experience = [], education = [] } = cvEntry.data;
             )
         }
 
-        <div class="prose max-w-none">
+        <div class="prose cv-sections max-w-none">
             <Content />
         </div>
     </div>

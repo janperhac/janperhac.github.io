@@ -1,12 +1,30 @@
 ---
-import BaseListing from "../../layouts/BaseListing.astro";
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TeachingCard from "../../components/ui/TeachingCard.astro";
 import { PAGES } from "../../config";
 
 if (PAGES.teaching.isActive === false) {
     return Astro.redirect("/404");
 }
 
-const { title, subtitle } = PAGES.teaching;
+const courses = await getCollection("teaching");
+const groups = [
+    { title: "Currently involved", items: courses.filter((course) => course.data.active) },
+    { title: "Previously involved", items: courses.filter((course) => !course.data.active) },
+].filter(({ items }) => items.length > 0);
 ---
 
-<BaseListing collection="teaching" title={title} subtitle={subtitle} />
+<BaseLayout title={PAGES.teaching.title}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.teaching.title}</h1>
+        <p class="page-subtitle">{PAGES.teaching.subtitle}</p>
+    </header>
+
+    {groups.map(({ title, items }) => (
+        <section class="section">
+            <h2 class="section-title">{title}</h2>
+            <div class="teaching-grid">{items.map((entry) => <TeachingCard entry={entry} />)}</div>
+        </section>
+    ))}
+</BaseLayout>

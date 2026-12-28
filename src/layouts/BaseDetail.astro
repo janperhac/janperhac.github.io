@@ -23,7 +23,7 @@ const detail = getDetailItem(entry, collection);
 const meta = [];
 if (detail.date) meta.push({ label: "Date", value: detail.date, icon: "Calendar" });
 if (detail.authors) meta.push({ label: "Author", value: detail.authors, icon: "User" });
-if (detail.extraInput) {
+if (detail.extraInput && collection !== "projects") {
     const icon = "Institution";
     const label = collection === "publications" ? "Journal" : collection === "talks" ? "Event" : collection === "teaching" ? "Institution" : "Info";
     meta.push({ label, value: detail.extraInput, icon });
@@ -63,6 +63,25 @@ const ogImage = entry.data.image || SITE.ogImage;
                     <Tag name={tag} size="sm" />
                 ))}
             </div>
+        )}
+
+        {collection === "talks" && (
+            <section class="section">
+                <p>{[entry.data.format, entry.data.time].filter(Boolean).join(", ")}</p>
+                {entry.data.description && <p>{entry.data.description}</p>}
+                <p class="card-links">
+                    {entry.data.links.map((link: { label: string; url: string }) => (
+                        <a href={link.url} target="_blank" rel="noopener noreferrer">{link.label}</a>
+                    ))}
+                </p>
+            </section>
+        )}
+
+        {entry.data.abstract && (
+            <section class="section">
+                <h2 class="section-title">Abstract</h2>
+                <p>{entry.data.abstract}</p>
+            </section>
         )}
 
         <div class="prose">

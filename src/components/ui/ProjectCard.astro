@@ -1,0 +1,20 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { withBase } from "../../utils/urls";
+
+interface Props {
+    entry: CollectionEntry<"projects">;
+}
+
+const { id, data } = Astro.props.entry;
+const { title, description, role, grant, period, current } = data;
+---
+
+<article class="card">
+    <h3 class="card-title"><a href={withBase(`/projects/${id}`)}>{title}</a></h3>
+    <div class="card-venue">
+        <span class={`badge ${role === "Researcher" ? "badge-conference" : "badge-journal"}`}>{role}</span>
+        <span>{grant} · {period}{!current && " · Completed"}</span>
+    </div>
+    <p class="card-text">{description}</p>
+</article>

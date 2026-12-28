@@ -1,0 +1,81 @@
+---
+interface Props {
+    /** Plural noun used in labels, e.g. "publications". */
+    noun: string;
+    types?: { value: string; label: string }[];
+}
+
+const { noun, types } = Astro.props;
+---
+
+<div class="filters" data-filters hidden>
+    <input type="search" class="filter-control filter-search" data-filter-search aria-label={`Search in ${noun}`} placeholder={`Search in ${noun}...`} />
+    {types && (
+        <select class="filter-control" data-filter-type aria-label="Type">
+            <option value="all">All types</option>
+            {types.map(({ value, label }) => <option value={value}>{label}</option>)}
+        </select>
+    )}
+    <input type="number" inputmode="numeric" class="filter-control filter-year" data-filter-from aria-label="From year" placeholder="From year" />
+    <input type="number" inputmode="numeric" class="filter-control filter-year" data-filter-to aria-label="To year" placeholder="To year" />
+</div>
+
+<script>
+    const normalize = (text: string) =>
+        text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+
+    // Filters stay hidden without JavaScript, so the full list is always readable.
+    function initFilters() {
+        const filters = document.querySelector<HTMLElement>("[data-filters]");
+        if (!filters || !filters.hidden) return;
+        filters.hidden = false;
+
+        const field = (name: string) =>
+            filters.querySelector<HTMLInputElement | HTMLSelectElement>(`[data-filter-${name}]`);
+        const search = field("search");
+        const type = field("type");
+        const from = field("from");
+        const to = field("to");
+        const empty = document.querySelector<HTMLElement>("[data-filter-empty]");
+        const groups = [...document.querySelectorAll<HTMLElement>("[data-year-group]")].map((group) => ({
+            group,
+            year: Number(group.dataset.yearGroup),
+            count: group.querySelector<HTMLElement>("[data-year-count]"),
+            items: [...group.querySelectorAll<HTMLElement>("[data-filter-item]")].map((item) => ({
+                item,
+                type: item.dataset.type,
+                text: normalize(item.textContent ?? ""),
+            })),
+        }));
+
+        const apply = () => {
+            const words = normalize(search?.value ?? "").split(/\s+/).filter(Boolean);
+            const wantedType = type?.value ?? "all";
+            const min = Number(from?.value) || -Infinity;
+            const max = Number(to?.value) || Infinity;
+            let total = 0;
+
+            for (const { group, year, count, items } of groups) {
+                let visible = 0;
+                for (const { item, type, text } of items) {
+                    const show =
+                        year >= min &&
+                        year <= max &&
+                        (wantedType === "all" || type === wantedType) &&
+                        words.every((word) => text.includes(word));
+                    item.hidden = !show;
+                    if (show) visible++;
+                }
+                group.hidden = visible === 0;
+                if (count) count.textContent = `(${visible})`;
+                total += visible;
+            }
+            if (empty) empty.hidden = total > 0;
+        };
+
+        filters.addEventListener("input", apply);
+        apply();
+    }
+
+    document.addEventListener("astro:page-load", initFilters);
+</script>

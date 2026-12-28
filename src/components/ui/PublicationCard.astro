@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from "astro:content";
+import Authors from "./Authors.astro";
+
+interface Props {
+    entry: CollectionEntry<"publications">;
+}
+
+const { title, author, journal, date, type, abstract, external_url } = Astro.props.entry.data;
+const typeLabel = { journal: "Journal", conference: "Conference", preprint: "Preprint" }[type];
+---
+
+<article class="card" data-filter-item data-type={type}>
+    <h3 class="card-title">
+        {external_url ? <a href={external_url} target="_blank" rel="noopener noreferrer">{title}</a> : title}
+    </h3>
+    {author && <Authors names={author} />}
+    <div class="card-venue">
+        <span class={`badge badge-${type}`}>{typeLabel}</span>
+        <span><cite>{journal}</cite> ({date})</span>
+    </div>
+    {abstract && (
+        <details class="card-details">
+            <summary class="btn btn-sm">Abstract</summary>
+            <p>{abstract}</p>
+        </details>
+    )}
+</article>
