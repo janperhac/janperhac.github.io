@@ -1,6 +1,6 @@
 ---
 import { withBase } from "../utils/urls";
-import { SITE, THEME_CONFIG, ANALYTICS, THEMES } from "../config";
+import { SITE, SOCIALS, THEME_CONFIG, ANALYTICS, THEMES } from "../config";
 import { ClientRouter } from "astro:transitions";
 import LeftSidebar from "../components/layout/LeftSidebar.astro";
 import RightMain from "../components/layout/RightMain.astro";
@@ -45,6 +45,8 @@ const jsonLd = {
     url: SITE.website,
     jobTitle: "Assistant Professor",
     description: SITE.desc,
+    affiliation: { "@type": "CollegeOrUniversity", name: "Technical University of Košice" },
+    sameAs: SOCIALS.filter(({ href, isActive }) => isActive && href.startsWith("https")).map(({ href }) => href),
 };
 ---
 

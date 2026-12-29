@@ -442,6 +442,7 @@ a:hover,
 
 .sidebar-name {
     font-size: 1.5rem;
+    opacity: 1;
     font-weight: 800;
     letter-spacing: -0.02em;
     line-height: 1.2;
@@ -817,8 +818,32 @@ a:hover,
     font-size: 0.85rem;
 }
 
-.card-details {
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 0.5rem;
     margin-top: 0.5rem;
+}
+
+.card-details {
+    min-width: 0;
+}
+
+.card-details[open] {
+    flex-basis: 100%;
+}
+
+.bibtex pre {
+    margin: 0.75rem 0 0.5rem;
+    padding: 0.75rem 1rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 0.25rem;
 }
 
 .card-details summary {

@@ -3,6 +3,7 @@ import { getEntry, render } from "astro:content";
 import BaseLayout from "./BaseLayout.astro";
 import BackLink from "../components/ui/BackLink.astro";
 import Tag from "../components/ui/Tag.astro";
+import PublicationActions from "../components/ui/PublicationActions.astro";
 import Icon from "../components/ui/Icon.astro";
 import { getDetailItem } from "../utils/adapters";
 import { SITE } from "../config";
@@ -75,6 +76,10 @@ const ogImage = entry.data.image || SITE.ogImage;
                     ))}
                 </p>
             </section>
+        )}
+
+        {collection === "publications" && (
+            <div class="mb-6"><PublicationActions entry={entry} showAbstract={false} /></div>
         )}
 
         {entry.data.abstract && (

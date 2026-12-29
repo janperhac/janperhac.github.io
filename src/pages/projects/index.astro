@@ -22,7 +22,7 @@ const projects = (await getCollection("projects")).sort(
 );
 ---
 
-<BaseLayout title={PAGES.projects.title}>
+<BaseLayout title={PAGES.projects.title} description={PAGES.projects.description}>
     <header class="page-header">
         <h1 class="page-title">{PAGES.projects.title}</h1>
         <p class="page-subtitle">{PAGES.projects.subtitle}</p>

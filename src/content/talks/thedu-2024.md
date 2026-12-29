@@ -14,7 +14,7 @@ links:
   - label: "Conference"
     url: "https://merz.gitlabpages.inria.fr/2024-ijcar/"
   - label: "OnlineProver"
-    url: "https://onlineprover.com/"
+    url: "https://onlineprover.kpi.fei.tuke.sk/"
   - label: "Project website"
     url: "https://onlineprover.github.io/"
 ---

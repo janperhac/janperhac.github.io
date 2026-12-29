@@ -5,7 +5,7 @@ export const SITE: SiteConfig = {
     author: "Ján Perháč",
     desc: "Academic portfolio of Ján Perháč: logic, type theory and proof assistants.",
     title: "Ján Perháč",
-    ogImage: "favicon.svg",
+    ogImage: "og-image.png",
     postPerPage: 5,
     favicon: "/favicon.svg",
     lang: "en",

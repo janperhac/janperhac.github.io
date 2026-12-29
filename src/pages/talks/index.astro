@@ -13,7 +13,7 @@ if (PAGES.talks.isActive === false) {
 const groups = groupByYear(await getCollection("talks"));
 ---
 
-<BaseLayout title={PAGES.talks.title}>
+<BaseLayout title={PAGES.talks.title} description={PAGES.talks.description}>
     <header class="page-header">
         <h1 class="page-title">{PAGES.talks.title}</h1>
         <p class="page-subtitle">{PAGES.talks.subtitle}</p>

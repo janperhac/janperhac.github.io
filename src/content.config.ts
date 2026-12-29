@@ -11,6 +11,8 @@ const publications = defineCollection({
         journal: z.string().optional(),
         type: z.enum(['journal', 'conference', 'preprint']),
         abstract: z.string().optional(),
+        doi: z.string().optional(),
+        pdf: z.string().url().optional(),
         citationCount: z.number().int().nonnegative().optional(),
         external_url: z.string().optional(),
         image: z.string().optional(),
@@ -93,6 +95,18 @@ const projects = defineCollection({
     }),
 });
 
+const tools = defineCollection({
+    loader: glob({ pattern: "**/*.md", base: "./src/content/tools" }),
+    schema: z.object({
+        title: z.string(),
+        description: z.string(),
+        url: z.string().url(),
+        paper: z.string().url().optional(),
+        source: z.string().url().optional(),
+        order: z.number().int(),
+    }),
+});
+
 const cv = defineCollection({
     loader: glob({ pattern: "cv.md", base: "./src/content" }),
     schema: z.object({
@@ -121,6 +135,7 @@ export const collections = {
     'posts': posts,
     'bio': bio,
     'projects': projects,
+    'tools': tools,
     'cv': cv,
     'teaching': teaching,
 };

@@ -20,5 +20,7 @@ export default defineConfig({
   },
   site: 'https://janperhac.github.io',
   base: '/',
-  integrations: [sitemap()],
+  integrations: [sitemap({
+    filter: (page) => !/\/(dev-tools|posts|tags)\//.test(page),
+  })],
 });

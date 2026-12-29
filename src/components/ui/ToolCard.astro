@@ -1,0 +1,24 @@
+---
+import type { CollectionEntry } from "astro:content";
+
+interface Props {
+    entry: CollectionEntry<"tools">;
+}
+
+const { title, description, url, paper, source } = Astro.props.entry.data;
+const links = [
+    { label: "Open tool", href: url },
+    { label: "Paper", href: paper },
+    { label: "Source code", href: source },
+].filter(({ href }) => href);
+---
+
+<article class="card">
+    <h3 class="card-title"><a href={url} target="_blank" rel="noopener noreferrer">{title}</a></h3>
+    <p class="card-text">{description}</p>
+    <p class="card-links">
+        {links.map(({ label, href }) => (
+            <a href={href} target="_blank" rel="noopener noreferrer" aria-label={`${label}: ${title}`}>{label}</a>
+        ))}
+    </p>
+</article>

@@ -1,0 +1,46 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { toBibtex } from "../../utils/bibtex";
+
+interface Props {
+    entry: CollectionEntry<"publications">;
+    showAbstract?: boolean;
+}
+
+const { entry, showAbstract = true } = Astro.props;
+const { title, doi, pdf, abstract } = entry.data;
+---
+
+<div class="card-actions">
+    {doi && <a class="btn btn-sm" href={`https://doi.org/${doi}`} target="_blank" rel="noopener noreferrer" aria-label={`DOI: ${title}`}>DOI</a>}
+    {pdf && <a class="btn btn-sm" href={pdf} target="_blank" rel="noopener noreferrer" aria-label={`PDF: ${title}`}>PDF</a>}
+    <details class="card-details" data-filter-ignore>
+        <summary class="btn btn-sm">BibTeX</summary>
+        <div class="bibtex">
+            <pre><code data-bibtex>{toBibtex(entry)}</code></pre>
+            <button type="button" class="btn btn-sm" data-copy-bibtex aria-live="polite">Copy</button>
+        </div>
+    </details>
+    {showAbstract && abstract && (
+        <details class="card-details">
+            <summary class="btn btn-sm">Abstract</summary>
+            <p>{abstract}</p>
+        </details>
+    )}
+</div>
+
+<script>
+    // One delegated listener survives client-side navigation.
+    document.addEventListener("click", async (event) => {
+        const button = (event.target as Element).closest<HTMLButtonElement>("[data-copy-bibtex]");
+        if (!button) return;
+        const text = button.parentElement?.querySelector("[data-bibtex]")?.textContent ?? "";
+        try {
+            await navigator.clipboard.writeText(text);
+            button.textContent = "Copied";
+        } catch {
+            button.textContent = "Copy failed";
+        }
+        setTimeout(() => (button.textContent = "Copy"), 2000);
+    });
+</script>

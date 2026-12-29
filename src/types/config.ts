@@ -47,6 +47,8 @@ export interface SocialLink {
 export interface PageConfig {
     title: string;
     subtitle: string;
+    /** Search engine description; falls back to SITE.desc. */
+    description?: string;
     isActive: boolean;
 }
 

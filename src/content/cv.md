@@ -48,7 +48,7 @@ A complete list is on the [Publications](/publications) page.
 
 **2020** · Z. Bilanová, **J. Perháč**, E. Chovancová, M. Chovanec. [Logic Analysis of Natural Language Based on Predicate Linear Logic](https://doi.org/10.12700/APH.17.6.2020.6.14). *Acta Polytechnica Hungarica* 17(6), 239–252.
 
-**2017** · **J. Perháč**, D. Mihályi, V. Novitzká. Modeling Synchronization Problems: From Composed Petri Nets to Provable Linear Sequents. *Acta Polytechnica Hungarica* 14(8), 165–182.
+**2017** · **J. Perháč**, D. Mihályi, V. Novitzká. [Modeling Synchronization Problems: From Composed Petri Nets to Provable Linear Sequents](https://doi.org/10.12700/aph.14.8.2017.8.9). *Acta Polytechnica Hungarica* 14(8), 165–182.
 
 ### Conference and Workshop Papers
 
@@ -58,7 +58,7 @@ A complete list is on the [Publications](/publications) page.
 
 **2025** · **J. Perháč**, S. Novotný, S. Chodarev, J. T. Kristensen, L. Tveito, O. Shturmov, M. K. Thomsen. [OnlineProver: Experience with a Visualisation Tool for Teaching Formal Proofs](https://arxiv.org/abs/2505.05987). *ThEdu*, EPTCS 419, 55–74.
 
-**2024** · J. T. Kristensen, **J. Perháč**, M. K. Thomsen, L. Tveito, O. Shturmov, S. Novotný, S. Chodarev. OnlineProver: First Experience with Teaching Formal Proofs. *Norsk IKT-konferanse for forskning og utdanning*, No. 4 (UDIT 2024).
+**2024** · J. T. Kristensen, **J. Perháč**, M. K. Thomsen, L. Tveito, O. Shturmov, S. Novotný, S. Chodarev. [OnlineProver: First Experience with Teaching Formal Proofs](https://doi.org/10.5324/nikt.6205). *Norsk IKT-konferanse for forskning og utdanning*, No. 4 (UDIT 2024).
 
 **2024** · B. Bekiaris, **J. Perháč**. [Interactive Proof Assistant Based on Resolution Method in First Order Logic](https://doi.org/10.1109/ines63318.2024.10629140). *INES 2024*.
 
@@ -154,7 +154,7 @@ A complete list is on the [Publications](/publications) page.
 
 **May 2026** · Using Rocq for Proofs in Formal Semantics. Invited lecture, University of Oslo, Norway.
 
-**February 2026** · Proof Assistants for Education. Invited lecture, Eötvös Loránd University, Budapest, Hungary.
+**9 February 2026** · Proof Assistants for Education. Invited lecture, Eötvös Loránd University, Budapest, Hungary.
 
 **May 2025** · Proof Assistants in Education: How OnlineProver Makes Proofs Accessible. Invited lecture, University of Oslo, Norway.
 

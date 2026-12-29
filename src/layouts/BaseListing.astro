@@ -11,9 +11,10 @@ interface Props {
     subtitle?: string;
     entries?: any[];
     page?: any;
+    robots?: "index, follow" | "noindex, nofollow";
 }
 
-const { collection, title, subtitle, entries: manualEntries, page } = Astro.props;
+const { collection, title, subtitle, entries: manualEntries, page, robots } = Astro.props;
 
 let entries = manualEntries || (collection !== "all" ? await getCollection(collection as any) : []);
 if (page) entries = page.data;
@@ -25,7 +26,7 @@ const sortedEntries = entries.sort((a: any, b: any) => {
 });
 ---
 
-<BaseLayout title={title}>
+<BaseLayout title={title} robots={robots}>
     {(title || subtitle) && (
         <header class="page-header">
             {title && <h1 class="page-title">{title}</h1>}

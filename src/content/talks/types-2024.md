@@ -16,7 +16,7 @@ links:
   - label: "Conference"
     url: "https://types2024.itu.dk/"
   - label: "OnlineProver"
-    url: "https://onlineprover.com/"
+    url: "https://onlineprover.kpi.fei.tuke.sk/"
   - label: "Project website"
     url: "https://onlineprover.github.io/"
 ---

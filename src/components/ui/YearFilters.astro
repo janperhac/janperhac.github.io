@@ -24,6 +24,13 @@ const { noun, types } = Astro.props;
     const normalize = (text: string) =>
         text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
 
+    // BibTeX repeats the card's data and would match words such as "article".
+    const searchText = (item: HTMLElement) => {
+        const copy = item.cloneNode(true) as HTMLElement;
+        copy.querySelectorAll("[data-filter-ignore]").forEach((element) => element.remove());
+        return normalize(copy.textContent ?? "");
+    };
+
     // Filters stay hidden without JavaScript, so the full list is always readable.
     function initFilters() {
         const filters = document.querySelector<HTMLElement>("[data-filters]");
@@ -44,7 +51,7 @@ const { noun, types } = Astro.props;
             items: [...group.querySelectorAll<HTMLElement>("[data-filter-item]")].map((item) => ({
                 item,
                 type: item.dataset.type,
-                text: normalize(item.textContent ?? ""),
+                text: searchText(item),
             })),
         }));
 

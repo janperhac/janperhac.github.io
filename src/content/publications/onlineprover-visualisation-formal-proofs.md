@@ -1,5 +1,5 @@
 ---
-title: "Onlineprover: Experience with a visualisation tool for teaching formal proofs"
+title: "OnlineProver: Experience with a visualisation tool for teaching formal proofs"
 author: "J. Perháč, S. Novotný, S. Chodarev, J. T. Kristensen, L. Tveito, O. Shturmov, M. K. Thomsen"
 date: "2025"
 journal: "13th International Workshop on Theorem Proving Components for Educational Software (ThEdu), EPTCS 419, 55–74"
@@ -7,6 +7,8 @@ citationCount: 10
 external_url: "https://arxiv.org/abs/2505.05987"
 type: "conference"
 abstract: "OnlineProver is an interactive proof assistant tailored for the educational setting. Its main features include a user-friendly interface for editing and checking proofs. The user interface provides feedback directly within the derivation, based on error messages from a proof-checking web service. A basic philosophy of the tool is that it should aid the student while still ensuring that the students construct the proofs as if they were working on paper. We gathered feedback on the tool through a questionnaire, and we conducted an intervention to assess its effectiveness for students in a classroom setting, alongside an evaluation of technical aspects. The initial intervention showed that students were satisfied with using OnlineProver as part of their coursework, providing initial confirmation of the learning approach behind it. This gives clear directions for future developments, with the potential to find and evaluate how OnlineProver can improve the teaching of natural deduction."
+doi: "10.4204/eptcs.419.4"
+pdf: "https://arxiv.org/pdf/2505.05987"
 ---
 
 

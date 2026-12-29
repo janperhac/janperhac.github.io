@@ -8,7 +8,7 @@ category: "principal-investigator"
 startYear: 2023
 current: false
 tags: ["Logic", "Proof Assistants", "Education"]
-external_url: "https://onlineprover.com/"
+external_url: "https://onlineprover.kpi.fei.tuke.sk/"
 ---
 
 **Programme:** EEA and Norway Grants
@@ -23,4 +23,4 @@ OnlineProver supports learning natural deduction in propositional and first-orde
 
 I served as the TUKE principal investigator. OnlineProver is currently used in teaching at three universities. The collaboration explored proof visualization, teaching materials, and interactive feedback.
 
-[Try OnlineProver](https://onlineprover.com/) · [TUKE instance](https://onlineprover.kpi.fei.tuke.sk/) · [Project website](https://onlineprover.github.io/) · [Team](https://onlineprover.github.io/team/)
+[Try OnlineProver](https://onlineprover.kpi.fei.tuke.sk/) · [Project website](https://onlineprover.github.io/) · [Team](https://onlineprover.github.io/team/)

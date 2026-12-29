@@ -25,7 +25,7 @@ const bio = bioCollection[0]?.data;
             />
         )}
         <div class="flex flex-col items-center max-lg:items-start">
-            {bio?.name && <h1 class="sidebar-name">{bio.name}</h1>}
+            {bio?.name && <p class="sidebar-name">{bio.name}</p>}
             {bio?.institution && (
                 <p class="sidebar-info">
                     <Icon name="Institution" size={24} />

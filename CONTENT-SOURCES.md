@@ -17,7 +17,11 @@ The Google Scholar profile listed 55 records, but one did not list Ján Perháč
 
 Publication abstracts (44 of 68) were retrieved on 28 December 2026 from arXiv, Crossref, OpenAlex, and the journal website, matched by DOI or by title, year, and author. Extraction errors were corrected; publications without a publicly available abstract show none.
 
-Talk dates, times, rooms, and abstracts come from the CV and the public programmes of TEAL 2026, TYPES 2024, and FOMEO 2022. The 2024 guest lecture in Oslo is dated 24 April 2024 according to the course announcement; the CV lists 05/2024.
+Talk dates, times, rooms, and abstracts come from the CV and the public programmes of TEAL 2026, TYPES 2024, and FOMEO 2022. The 2024 guest lecture in Oslo is dated 24 April 2024 according to the course announcement; the CV lists 05/2024, and Ján Perháč confirmed the April date. He also confirmed the EAADS 2026 talk date (first day of the workshop, 4 November 2026) and author order. The date, outline, and slides of the ELTE lecture (9 February 2026) come from the Budapest Type Theory Seminar page.
+
+On 28 December 2026 the publication list was compared with Crossref, OpenAlex, and CEUR-WS. DOIs, missing page ranges, and freely available PDFs were added. Three page ranges follow the publisher instead of the CV: ICTERI 2019 (44–52), SAMI 2026 (119–124), and Informatics 2017 (293–298). The co-author of the SACI 2018 paper is spelled Reľovský at Ján Perháč's request; the publisher record has Relosky. The DOI 10.2478/aei-2026-0018 did not resolve, so that paper links to DOAJ.
+
+OnlineProver links point to the TUKE instance because onlineprover.com was not reachable over HTTPS.
 
 Study dates, employment dates, and researcher identifiers come from the CV. The home address, mobile number, age, and driving licence listed there are deliberately not published. English titles of projects without an official English page are translations. No personal photo was added. The original Shannon template content is preserved under `example_contents/shannon/` outside the live content collections. Blog navigation is hidden pending original posts.
 

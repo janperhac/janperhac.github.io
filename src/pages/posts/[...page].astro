@@ -25,4 +25,5 @@ const { page } = Astro.props;
     title={PAGES.blog.title}
     subtitle={PAGES.blog.subtitle}
     page={page}
+    robots={page.total === 0 ? "noindex, nofollow" : undefined}
 />

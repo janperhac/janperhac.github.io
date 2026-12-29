@@ -12,7 +12,7 @@ links:
   - label: "Course page"
     url: "https://www.uio.no/studier/emner/matnat/ifi/IN5630/v25/"
   - label: "OnlineProver"
-    url: "https://onlineprover.com/"
+    url: "https://onlineprover.kpi.fei.tuke.sk/"
   - label: "Project website"
     url: "https://onlineprover.github.io/"
 ---

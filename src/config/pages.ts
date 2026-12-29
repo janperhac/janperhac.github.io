@@ -4,6 +4,7 @@ export const PAGES: PagesConfig = {
     home: {
         title: "About Me",
         subtitle: "",
+        description: "Ján Perháč, Assistant Professor at the Technical University of Košice: mathematical logic, type theory, proof assistants, and tools for teaching formal methods.",
         isActive: true,
     },
     blog: {
@@ -14,21 +15,25 @@ export const PAGES: PagesConfig = {
     publications: {
         title: "Publications",
         subtitle: "A collection of research papers and scientific articles.",
+        description: "Journal articles, conference papers, and preprints by Ján Perháč on logic, type theory, semantics, and tools for teaching formal methods.",
         isActive: true,
     },
     talks: {
         title: "Talks & Presentations",
         subtitle: "Invited lectures and conference presentations.",
+        description: "Invited lectures and conference talks by Ján Perháč on proof assistants, type theory, and formal methods education.",
         isActive: true,
     },
     projects: {
         title: "Research & Projects",
         subtitle: "Research grants, educational projects, and tools.",
+        description: "Research and educational projects of Ján Perháč, including type theory education, OnlineProver, and EuroProofNet.",
         isActive: true,
     },
     teaching: {
         title: "Teaching",
         subtitle: "Academic courses and educational materials.",
+        description: "Courses taught by Ján Perháč at the Technical University of Košice: Type Theory, Logic for Informaticians, Database Systems, and User Interfaces and User Experience.",
         isActive: true,
     },
     tags: {
@@ -39,6 +44,7 @@ export const PAGES: PagesConfig = {
     cv: {
         title: "Curriculum Vitae",
         subtitle: "Academic and professional history.",
+        description: "Curriculum vitae of Ján Perháč: experience, education, selected publications, research projects, mobilities, and professional service.",
         isActive: true,
     },
 };
