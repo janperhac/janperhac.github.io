@@ -12,8 +12,6 @@ facts:
     value: "Logic for Informaticians, Technical University of Košice"
   - label: "Authors"
     value: "Ján Perháč, Patrik Čmil, Samuel Novotný"
-  - label: "Usability"
-    value: "System Usability Scale 80.53 out of 100 (19 students)"
   - label: "Languages"
     value: "English, Slovak"
 order: 4
