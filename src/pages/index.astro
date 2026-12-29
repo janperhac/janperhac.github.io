@@ -1,7 +1,6 @@
 ---
-import { getCollection, getEntry, render } from "astro:content";
+import { getEntry, render } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import ToolCard from "../components/ui/ToolCard.astro";
 import { PAGES } from "../config";
 
 // Load bio content
@@ -9,8 +8,6 @@ const bioEntry = await getEntry("bio", "bio");
 const { Content: BioContent } = bioEntry
 	? await render(bioEntry)
 	: { Content: null };
-
-const tools = (await getCollection("tools")).sort((a, b) => a.data.order - b.data.order);
 ---
 
 <BaseLayout title={PAGES.home.title} description={PAGES.home.description}>
@@ -30,11 +27,5 @@ const tools = (await getCollection("tools")).sort((a, b) => a.data.order - b.dat
 		<div class="prose">
 			{BioContent ? <BioContent /> : <p>Loading bio...</p>}
 		</div>
-		{tools.length > 0 && (
-			<section class="year-group mt-10">
-				<h2 class="year-heading">Tools</h2>
-				<div class="year-items">{tools.map((entry) => <ToolCard entry={entry} />)}</div>
-			</section>
-		)}
 	</div>
 </BaseLayout>

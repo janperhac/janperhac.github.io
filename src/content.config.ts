@@ -97,12 +97,16 @@ const projects = defineCollection({
 
 const tools = defineCollection({
     loader: glob({ pattern: "**/*.md", base: "./src/content/tools" }),
-    schema: z.object({
+    schema: ({ image }) => z.object({
         title: z.string(),
         description: z.string(),
         url: z.string().url(),
         paper: z.string().url().optional(),
+        slides: z.string().url().optional(),
         source: z.string().url().optional(),
+        image: image(),
+        imageAlt: z.string(),
+        facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
         order: z.number().int(),
     }),
 });

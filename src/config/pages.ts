@@ -26,8 +26,14 @@ export const PAGES: PagesConfig = {
     },
     projects: {
         title: "Research & Projects",
-        subtitle: "Research grants, educational projects, and tools.",
+        subtitle: "Research grants and educational projects.",
         description: "Research and educational projects of Ján Perháč, including type theory education, OnlineProver, and EuroProofNet.",
+        isActive: true,
+    },
+    tools: {
+        title: "Tools",
+        subtitle: "Interactive web tools for teaching logic, type theory, and formal proofs.",
+        description: "Interactive tools for teaching logic and formal methods co-developed by Ján Perháč: OnlineProver, Rocq Game, LogicProof, and ProverSLD.",
         isActive: true,
     },
     teaching: {

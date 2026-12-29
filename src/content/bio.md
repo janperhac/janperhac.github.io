@@ -7,7 +7,7 @@ institution: "Technical University of Košice"
 
 I am an **Assistant Professor** at the Department of Computers and Informatics, Faculty of Electrical Engineering and Informatics, Technical University of Košice (TUKE), Slovakia.
 
-My research lies at the intersection of **mathematical logic**, **type theory**, and **programming language semantics**. I also co-develop interactive tools for teaching logic and formal methods, including **OnlineProver**, currently used in teaching at three universities, and **Rocq Game**.
+My research lies at the intersection of **mathematical logic**, **type theory**, and **programming language semantics**. I also co-develop [interactive tools](/tools) for teaching logic and formal methods, including **OnlineProver**, currently used in teaching at three universities, and **Rocq Game**.
 
 ## Research interests
 

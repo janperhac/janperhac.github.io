@@ -1,0 +1,21 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ToolCard from "../../components/ui/ToolCard.astro";
+import { PAGES } from "../../config";
+
+if (PAGES.tools.isActive === false) {
+    return Astro.redirect("/404");
+}
+
+const tools = (await getCollection("tools")).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout title={PAGES.tools.title} description={PAGES.tools.description}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.tools.title}</h1>
+        <p class="page-subtitle">{PAGES.tools.subtitle}</p>
+    </header>
+
+    <div>{tools.map((entry) => <ToolCard entry={entry} />)}</div>
+</BaseLayout>

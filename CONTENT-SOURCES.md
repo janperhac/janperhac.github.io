@@ -26,3 +26,5 @@ OnlineProver links point to the TUKE instance because onlineprover.com was not r
 Study dates, employment dates, and researcher identifiers come from the CV. The home address, mobile number, age, and driving licence listed there are deliberately not published. English titles of projects without an official English page are translations. No personal photo was added. The original Shannon template content is preserved under `example_contents/shannon/` outside the live content collections. Blog navigation is hidden pending original posts.
 
 The site is configured for https://janperhac.github.io/ and deployed through GitHub Actions.
+
+Tool descriptions and facts come from the tools' own About and documentation pages, the LogicProof README, and the related papers. Screenshots were taken from the live tools on 29 December 2026; the Rocq Game workspace image is the preview published on its home page.
