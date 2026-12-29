@@ -23,7 +23,7 @@ On 28 December 2026 the publication list was compared with Crossref, OpenAlex, a
 
 OnlineProver links point to the TUKE instance because onlineprover.com was not reachable over HTTPS.
 
-Study dates, employment dates, and researcher identifiers come from the CV. The home address, mobile number, age, and driving licence listed there are deliberately not published. English titles of projects without an official English page are translations. No personal photo was added. The original Shannon template content is preserved under `example_contents/shannon/` outside the live content collections. Blog navigation is hidden pending original posts.
+Study dates, employment dates, and researcher identifiers come from the CV. The home address, mobile number, age, and driving licence listed there are deliberately not published. Since 29 December 2026 the CV page is deliberately a short version: it links to the other pages for details and leaves out the list of conferences attended, the individual faculty grants, and exact dates of stays. English titles of projects without an official English page are translations. No personal photo was added. The original Shannon template content is preserved under `example_contents/shannon/` outside the live content collections. Blog navigation is hidden pending original posts.
 
 The site is configured for https://janperhac.github.io/ and deployed through GitHub Actions.
 
@@ -35,6 +35,6 @@ Membership descriptions come from the CV and the websites of The Proof Society, 
 
 Ján Perháč confirmed that EvPres started in 2024; the project website gives September 2024. The CV and the department page list September 2025.
 
-Research stays follow the CV, the EvPres and OnlineProver news pages, and the Budapest Type Theory Seminar page. The OnlineProver news page gives different dates for the June 2024 stay in Oslo (29 May to 9 October 2024); the CV dates (1–9 June 2024) are used. The UDERIF forum in Da Nang was a meeting, not a stay, and is listed only in the CV. University photos come from Wikimedia Commons under the licences listed under Photo credits on the page; they were resized and are cropped for display.
+Research stays follow the CV, the EvPres and OnlineProver news pages, and the Budapest Type Theory Seminar page. The OnlineProver news page gives different dates for the June 2024 stay in Oslo (29 May to 9 October 2024); the CV dates (1–9 June 2024) are used. The UDERIF forum in Da Nang was a meeting, not a stay, and is not listed on the site. University photos come from Wikimedia Commons under the licences listed under Photo credits on the page; they were resized and are cropped for display.
 
 Course descriptions, outlines, and project formats come from the course websites at kurzy.kpi.fei.tuke.sk, checked on 29 December 2026; textbooks, supervision counts, and guest lectures come from the CV. The typing derivation, database, and UX diagrams were drawn for this site.
