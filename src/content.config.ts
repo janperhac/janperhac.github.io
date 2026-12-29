@@ -131,6 +131,26 @@ const memberships = defineCollection({
     }),
 });
 
+const stays = defineCollection({
+    loader: glob({ pattern: "**/*.md", base: "./src/content/stays" }),
+    schema: ({ image }) => z.object({
+        title: z.string(),
+        description: z.string(),
+        image: image(),
+        imageAlt: z.string(),
+        credits: z.array(z.object({
+            subject: z.string(),
+            author: z.string(),
+            license: z.string(),
+            licenseUrl: z.string().url(),
+            source: z.string().url(),
+        })).default([]),
+        facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+        links: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
+        order: z.number().int(),
+    }),
+});
+
 const cv = defineCollection({
     loader: glob({ pattern: "cv.md", base: "./src/content" }),
     schema: z.object({
@@ -161,6 +181,7 @@ export const collections = {
     'projects': projects,
     'tools': tools,
     'memberships': memberships,
+    'stays': stays,
     'cv': cv,
     'teaching': teaching,
 };

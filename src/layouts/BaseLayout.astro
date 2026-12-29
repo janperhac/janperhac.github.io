@@ -129,6 +129,19 @@ const jsonLd = {
         <ClientRouter />
 
         {
+            import.meta.env.PROD && ANALYTICS.plausibleSrc && (
+                <Fragment>
+                    <!-- Privacy-friendly analytics by Plausible -->
+                    <script is:inline async src={ANALYTICS.plausibleSrc} />
+                    <script is:inline>
+                        window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+                        plausible.init()
+                    </script>
+                </Fragment>
+            )
+        }
+
+        {
             (ANALYTICS.umami.websiteId || ANALYTICS.ga4Id) && (
                 <script is:inline define:vars={{
                     umamiId: ANALYTICS.umami.websiteId,

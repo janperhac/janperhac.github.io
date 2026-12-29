@@ -1,0 +1,36 @@
+---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+interface Props {
+    id: string;
+    title: string;
+    description: string;
+    image: ImageMetadata;
+    imageAlt: string;
+    facts: { label: string; value: string }[];
+    links: { label: string; url: string }[];
+    eager?: boolean;
+}
+
+const { id, title, description, image, imageAlt, facts, links, eager = false } = Astro.props;
+---
+
+<article class="tool-card" id={id}>
+    <Image src={image} alt={imageAlt} widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 400px" class="tool-shot tool-shot-cropped" loading={eager ? "eager" : "lazy"} />
+    <div class="tool-detail">
+        <h2 class="card-title">{title}</h2>
+        <p class="card-text">{description}</p>
+        <dl class="tool-facts">
+            {facts.map(({ label, value }) => (<><dt>{label}</dt><dd>{value}</dd></>))}
+        </dl>
+        <div class="prose"><slot /></div>
+        {links.length > 0 && (
+            <div class="card-actions mt-4">
+                {links.map(({ label, url }) => (
+                    <a class="btn btn-sm" href={url} target="_blank" rel="noopener noreferrer" aria-label={`${label}: ${title}`}>{label}</a>
+                ))}
+            </div>
+        )}
+    </div>
+</article>

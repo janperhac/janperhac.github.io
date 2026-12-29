@@ -25,5 +25,5 @@
 ## Notes
 - Tailwind CSS v4 uses `@tailwindcss/vite` plugin (no tailwind.config.js)
 - LaTeX math rendering via remark-math/rehype-katex
-- Analytics supported via GA4 (`ga4Id`) and Umami (`umami.websiteId`) — configure in `src/config/site.ts`
+- Analytics supported via Plausible (`plausibleSrc`, enabled), GA4 (`ga4Id`) and Umami (`umami.websiteId`) — configure in `src/config/site.ts`
 - No lint/typecheck scripts configured

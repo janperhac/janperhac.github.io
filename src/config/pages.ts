@@ -2,7 +2,7 @@ import type { PagesConfig } from "../types";
 
 export const PAGES: PagesConfig = {
     home: {
-        title: "About Me",
+        title: "About me",
         subtitle: "",
         description: "Ján Perháč, Assistant Professor at the Technical University of Košice: mathematical logic, type theory, proof assistants, and tools for teaching formal methods.",
         isActive: true,
@@ -34,6 +34,12 @@ export const PAGES: PagesConfig = {
         title: "Tools",
         subtitle: "Interactive web tools for teaching logic, type theory, and formal proofs.",
         description: "Interactive tools for teaching logic and formal methods co-developed by Ján Perháč: OnlineProver, Rocq Game, LogicProof, and ProverSLD.",
+        isActive: true,
+    },
+    researchStays: {
+        title: "Research Stays",
+        subtitle: "Research visits and mobilities at universities abroad.",
+        description: "Research stays of Ján Perháč at the University of Seville, Eötvös Loránd University, the University of Oslo, the University of Plovdiv, and the University of Ljubljana.",
         isActive: true,
     },
     memberships: {

@@ -1,0 +1,43 @@
+---
+import { getCollection, render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import DetailCard from "../../components/ui/DetailCard.astro";
+import { PAGES } from "../../config";
+
+if (PAGES.researchStays.isActive === false) {
+    return Astro.redirect("/404");
+}
+
+const stays = await Promise.all(
+    (await getCollection("stays"))
+        .sort((a, b) => a.data.order - b.data.order)
+        .map(async (entry) => ({ entry, Content: (await render(entry)).Content })),
+);
+---
+
+<BaseLayout title={PAGES.researchStays.title} description={PAGES.researchStays.description}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.researchStays.title}</h1>
+        <p class="page-subtitle">{PAGES.researchStays.subtitle}</p>
+    </header>
+
+    <div>
+        {stays.map(({ entry: { id, data: { credits, ...data } }, Content }, index) => (
+            <DetailCard id={id} {...data} eager={index === 0}>
+                <Content />
+            </DetailCard>
+        ))}
+    </div>
+
+    <details class="card-details mt-6">
+        <summary class="btn btn-sm">Photo credits</summary>
+        <ul class="mt-3 text-sm">
+            {stays.flatMap(({ entry }) => entry.data.credits).map(({ subject, author, license, licenseUrl, source }) => (
+                <li>
+                    <a href={source} target="_blank" rel="noopener noreferrer">{subject}</a>: {author},{" "}
+                    <a href={licenseUrl} target="_blank" rel="noopener noreferrer">{license}</a>, resized and cropped
+                </li>
+            ))}
+        </ul>
+    </details>
+</BaseLayout>

@@ -29,6 +29,8 @@ export interface UmamiAnalyticsConfig {
 export interface AnalyticsConfig {
     ga4Id?: string;
     umami?: UmamiAnalyticsConfig;
+    /** URL of the site-specific Plausible script (pa-….js). */
+    plausibleSrc?: string;
 }
 
 export interface NavLink {

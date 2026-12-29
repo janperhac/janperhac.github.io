@@ -19,7 +19,7 @@ My research lies at the intersection of **mathematical logic**, **type theory**,
 
 ## Academic profile
 
-I have been an Assistant Professor at the Technical University of Košice since 2019, where I also completed my PhD in Informatics. I have undertaken research and teaching visits at the University of Seville, the University of Oslo, and Eötvös Loránd University.
+I have been an Assistant Professor at the Technical University of Košice since 2019, where I also completed my PhD in Informatics. I have undertaken [research and teaching visits](/research-stays) at the University of Seville, the University of Oslo, and Eötvös Loránd University.
 
 I teach **Type Theory**, **Logic for Informaticians**, and **Database Systems**, and have supervised 60 defended bachelor's and master's theses.
 

@@ -32,5 +32,7 @@ export const ANALYTICS: AnalyticsConfig = {
     // Google Analytics 4 Measurement ID (e.g., 'G-XXXXXXXXXX')
     ga4Id: "",
     // Umami Analytics configuration
-    umami: umami
+    umami: umami,
+    // Plausible script URL; loaded only in production builds
+    plausibleSrc: "https://plausible.kpi.fei.tuke.sk/js/pa-NyXpUFpXS6kB84-H1lBl6.js",
 };
