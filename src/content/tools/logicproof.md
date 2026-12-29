@@ -13,8 +13,6 @@ facts:
     value: "Logic for Informaticians, Technical University of Košice"
   - label: "Authors"
     value: "Ján Perháč, Vasyl Khashcha, Samuel Novotný"
-  - label: "Usability"
-    value: "System Usability Scale 79.5 out of 100 (35 students)"
   - label: "Languages"
     value: "English, Slovak, Ukrainian"
 order: 3

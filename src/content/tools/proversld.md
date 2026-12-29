@@ -30,7 +30,7 @@ order: 4
 
 ## In teaching
 
-ProverSLD was used in lectures on logic programming in the course Logic for Informaticians at TUKE. In a study with 19 students in 2026, they most often appreciated the clear SLD tree and its connection to the table.
+ProverSLD was used in lectures on logic programming in the course Logic for Informaticians at TUKE. In a study with 19 students in 2026, they most often appreciated the clear SLD tree and its connection to the table. The tool was presented at [PEG 2026](/talks/peg-2026-proversld).
 
 ## Read more
 
