@@ -25,11 +25,7 @@ I teach **Type Theory**, **Logic for Informaticians**, and **Database Systems**,
 
 I am the principal investigator of a national project that modernizes type theory education. Previously, I led the Slovak side of a joint project with the University of Oslo, which gave rise to OnlineProver, and represented Slovakia on the Management Committee of EuroProofNet, a European research network on formal proofs.
 
-## Memberships
-
-- **[The Proof Society](https://www.proofsociety.org/)**, focused on proof theory and related areas of mathematical logic
-- **[Association for Logic Programming](https://logicprogramming.org/)** and its **[Prolog Education Group](https://prolog-lang.org/Education/)**
-- **[Slovak Society for Applied Cybernetics and Informatics (SSAKI)](https://ssaki.tuke.sk/sk)**
+I am a member of [professional societies](/memberships) in proof theory, logic programming, and informatics.
 
 ## Contact
 

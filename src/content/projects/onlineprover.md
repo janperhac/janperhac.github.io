@@ -1,6 +1,7 @@
 ---
-title: "Modern Approaches and Tools for University Teaching of Theoretical Computer Science, Logic, Type Theory, and Semantics (OnlineProver)"
-description: "International project (Slovakia–Norway) on interactive formal-proof education in collaboration with the University of Oslo."
+title: "Modern Approaches and Tools for Teaching Classes at the University Level in Theoretical Computer Science: Courses of Logic, Types, and Semantics"
+acronym: "OnlineProver"
+description: "Slovak–Norwegian collaboration between TUKE and the University of Oslo that produced OnlineProver, an interactive tool for learning formal proofs."
 role: "Principal Investigator"
 grant: "EEA and Norway Grants, FBR-PDI-025"
 period: "2023–2024"
@@ -8,19 +9,42 @@ category: "principal-investigator"
 startYear: 2023
 current: false
 tags: ["Logic", "Proof Assistants", "Education"]
-external_url: "https://onlineprover.kpi.fei.tuke.sk/"
+external_url: "https://onlineprover.github.io/"
+website: "https://onlineprover.github.io/"
+image: "../../assets/projects/onlineprover-team-kosice.jpg"
+imageAlt: "OnlineProver project team during the second meeting in Košice"
+facts:
+  - label: "Programme"
+    value: "EEA and Norway Grants"
+  - label: "Grant"
+    value: "FBR-PDI-025"
+  - label: "Duration"
+    value: "2023–2024 (completed)"
+  - label: "My role"
+    value: "Principal Investigator at TUKE"
+  - label: "Partner"
+    value: "University of Oslo, Norway"
 ---
 
-**Programme:** EEA and Norway Grants
+## About the project
 
-**Grant:** FBR-PDI-025
+The two universities shared their experience in teaching logic, type theory, and semantics of programming languages. The main goal was an interactive tool in which students learn the principles of deduction and work with proofs as programs.
 
-**Period:** 2023–2024 (completed)
+## Results
 
-**Role:** Principal Investigator
+- **[OnlineProver](/tools/onlineprover).** The first prototype was released in April 2024, and first-order logic was added in August 2024.
+- **Use in teaching.** The tool was tested at TUKE and deployed in a discrete mathematics course at the IT University of Copenhagen in 2024.
+- **Publications.** Results were presented at [TYPES 2024](/talks/types-2024) and [ThEdu 2024](/talks/thedu-2024) and published in [EPTCS](/publications/onlineprover-visualisation-formal-proofs) and at [NIKT 2024](/publications/onlineprover-first-experience-teaching-formal-proofs).
+- **Teaching exchange.** Team members gave guest lectures at both universities.
 
-OnlineProver supports learning natural deduction in propositional and first-order logic. It grew out of a collaboration between TUKE and the University of Oslo under initiative **FBR-PDI-025**, supported by EEA and Norway Grants (2023–2024).
+![OnlineProver with a checked proof tree](../../assets/tools/onlineprover-proof.png)
+*A checked proof in the current version of OnlineProver.*
 
-I served as the TUKE principal investigator. OnlineProver is currently used in teaching at three universities. The collaboration explored proof visualization, teaching materials, and interactive feedback.
+## Project meetings
 
-[Try OnlineProver](https://onlineprover.kpi.fei.tuke.sk/) · [Project website](https://onlineprover.github.io/) · [Team](https://onlineprover.github.io/team/)
+- **14–20 October 2023**, University of Oslo
+- **13–17 November 2023**, Technical University of Košice
+- **26 February – 1 March 2024**, Technical University of Košice
+- **22–26 April 2024**, University of Oslo
+
+[Project website](https://onlineprover.github.io/) · [News](https://onlineprover.github.io/news/) · [Team](https://onlineprover.github.io/team/)

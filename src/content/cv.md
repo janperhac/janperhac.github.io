@@ -92,25 +92,25 @@ A complete list is on the [Publications](/publications) page.
 
 ### Research Projects: Principal Investigator and Management Roles
 
-**2025–2027** · [Modern Approaches to Type Theory Education](https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov), KEGA 052TUKE-4/2025. Principal Investigator.
+**09/2025–06/2028** · [Evaluation of Prestressing Forces in Prestressed Concrete Bridges (EvPres)](https://evpres.github.io/), APVV-23-0196. Principal Investigator from 1 January 2027, previously Researcher.
 
-**2023–2024** · Modern Approaches and Tools for University Teaching of Theoretical Computer Science, Logic, Type Theory, and Semantics, FBR-PDI-025, EEA and Norway Grants. Principal Investigator.
+**2025–2027** · [Modern Approaches in Educating IT Professionals in the Field of Type Theory](https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov), KEGA 052TUKE-4/2025. Principal Investigator.
+
+**2023–2024** · [Modern Approaches and Tools for Teaching Classes at the University Level in Theoretical Computer Science: Courses of Logic, Types, and Semantics](https://onlineprover.github.io/), FBR-PDI-025, EEA and Norway Grants. Principal Investigator.
 
 **2021–2025** · [EuroProofNet](https://europroofnet.github.io/), COST CA20111. Management Committee member for Slovakia.
 
 ### Research Projects: Other Current Projects
 
-**09/2025–06/2028** · [Determining Prestressing Forces in Prestressed Concrete Bridges](https://evpres.github.io/), APVV-23-0196. Researcher.
-
-**2025–2027** · Realistic Project Simulation and an Intelligent Product Owner Assistant for Computer Science Education, SK-HU-24-0037. Researcher.
+**2025–2027** · Realistic Project Simulation and Intelligent Product Owner Assistant for Improving Software Engineering Education, SK-HU-24-0037. Researcher.
 
 **07/2024–06/2028** · [Evolving Architectural Knowledge in the Edge-to-Cloud Continuum](https://kpi.fei.tuke.sk/en/projekty/evolving-architectural-knowledge-edge-cloud-continuum), APVV-23-0408. Researcher.
 
 ### Research Projects: Other Completed Projects
 
-**2023–2025** · New Principles in Teaching Formal Languages and Compilers, KEGA 030TUKE-4/2023. Researcher.
+**2023–2025** · Application of New Principles in the Education of IT Specialists in the Field of Formal Languages and Compilers, KEGA 030TUKE-4/2023. Researcher.
 
-**2020–2022** · New Semantic Technologies in Educating Young IT Experts, KEGA 011TUKE-4/2020. Researcher.
+**2020–2022** · Development of New Semantic Technologies in Educating Young IT Experts, KEGA 011TUKE-4/2020. Researcher.
 
 **2018–2019** · Semantic Technologies for Computer Science Education, SK-AT-2017-0012. Researcher.
 
@@ -213,7 +213,7 @@ I co-develop [OnlineProver](https://onlineprover.kpi.fei.tuke.sk/) and [Rocq Gam
 - **Bachelor's theses:** 31 defended.
 - **Semester projects:** 22 in progress.
 
-Figures are as of 7 December 2026.
+Figures are valid for the 2026/27 academic year.
 
 ## Languages
 

@@ -80,7 +80,7 @@ const bio = defineCollection({
 
 const projects = defineCollection({
     loader: glob({ pattern: "**/*.md", base: "./src/content/projects" }),
-    schema: z.object({
+    schema: ({ image }) => z.object({
         title: z.string(),
         description: z.string().optional(),
         category: z.enum(['principal-investigator', 'international', 'domestic']),
@@ -89,9 +89,15 @@ const projects = defineCollection({
         period: z.string(),
         startYear: z.number().int(),
         current: z.boolean(),
+        acronym: z.string().optional(),
+        roleNote: z.string().optional(),
+        /** The project's own website, shown as a button. */
+        website: z.string().url().optional(),
+        facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
         tags: z.array(z.string()).optional(),
         external_url: z.string().optional(),
-        image: z.string().optional(),
+        image: image(),
+        imageAlt: z.string(),
     }),
 });
 
@@ -104,6 +110,20 @@ const tools = defineCollection({
         paper: z.string().url().optional(),
         slides: z.string().url().optional(),
         source: z.string().url().optional(),
+        image: image(),
+        imageAlt: z.string(),
+        facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+        order: z.number().int(),
+    }),
+});
+
+const memberships = defineCollection({
+    loader: glob({ pattern: "**/*.md", base: "./src/content/memberships" }),
+    schema: ({ image }) => z.object({
+        title: z.string(),
+        description: z.string(),
+        url: z.string().url(),
+        links: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
         image: image(),
         imageAlt: z.string(),
         facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
@@ -140,6 +160,7 @@ export const collections = {
     'bio': bio,
     'projects': projects,
     'tools': tools,
+    'memberships': memberships,
     'cv': cv,
     'teaching': teaching,
 };

@@ -36,6 +36,12 @@ export const PAGES: PagesConfig = {
         description: "Interactive tools for teaching logic and formal methods co-developed by Ján Perháč: OnlineProver, Rocq Game, LogicProof, and ProverSLD.",
         isActive: true,
     },
+    memberships: {
+        title: "Memberships",
+        subtitle: "Professional societies and groups I belong to.",
+        description: "Professional memberships of Ján Perháč: The Proof Society, the Association for Logic Programming and its Prolog Education Group, and SSAKI.",
+        isActive: true,
+    },
     teaching: {
         title: "Teaching",
         subtitle: "Academic courses and educational materials.",

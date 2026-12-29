@@ -28,3 +28,7 @@ Study dates, employment dates, and researcher identifiers come from the CV. The 
 The site is configured for https://janperhac.github.io/ and deployed through GitHub Actions.
 
 Tool descriptions and facts come from the tools' own About and documentation pages, the LogicProof README, and the related papers. Screenshots were taken from the live tools on 29 December 2026; the Rocq Game workspace image is the preview published on its home page.
+
+Project titles, dates, and descriptions follow the project websites (EvPres, OnlineProver, EuroProofNet, SemTech), the TUKE department pages, the KEGA records on portalvs.sk, the COST database, and the TAIPO paper. Ján Perháč confirmed that he is Principal Investigator of EvPres from 1 January 2027. Photos come from the EvPres, OnlineProver, and EuroProofNet websites, and the TAIPO screenshot from the paper. The edge-to-cloud, compiler, semantics, and formula diagrams were drawn for this site.
+
+Membership descriptions come from the CV and the websites of The Proof Society, the Association for Logic Programming, the Prolog Education Group, SSAKI, and the Informatics conference, checked on 29 December 2026. The logos belong to these organisations; they were only placed on plain backgrounds.

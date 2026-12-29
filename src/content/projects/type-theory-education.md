@@ -1,6 +1,6 @@
 ---
-title: "Modern Approaches to Type Theory Education"
-description: "Modernizing university-level type theory teaching with interactive tools and materials."
+title: "Modern Approaches in Educating IT Professionals in the Field of Type Theory"
+description: "Modernising the Type Theory course with interactive visualisations, proof assistants, a web portal, and new study materials."
 role: "Principal Investigator"
 grant: "KEGA 052TUKE-4/2025"
 period: "2025–2027"
@@ -9,18 +9,39 @@ startYear: 2025
 current: true
 tags: ["Type Theory", "Education", "Formal Methods"]
 external_url: "https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov"
+image: "../../assets/tools/rocq-game-workspace.jpg"
+imageAlt: "Rocq Game workspace with theory, hints, a proof editor, and the proof state"
+facts:
+  - label: "Programme"
+    value: "Cultural and Educational Grant Agency (KEGA)"
+  - label: "Grant"
+    value: "052TUKE-4/2025"
+  - label: "Duration"
+    value: "1 January 2025 – 31 December 2027"
+  - label: "My role"
+    value: "Principal Investigator"
+  - label: "Team"
+    value: "Ján Perháč, Csaba Szabó (deputy), Valerie Novitzká, Samuel Novotný, Sergej Chodarev"
 ---
 
-**Programme:** KEGA
+## About the project
 
-**Grant:** 052TUKE-4/2025
+Type theory is a demanding, mostly theoretical subject. The project makes it easier to approach by letting students see how computations proceed and prove properties of type systems themselves.
 
-**Period:** 1 January 2025–31 December 2027
+## Objectives
 
-**Role:** Principal Investigator
+- **Visualisation software** that reproduces calculations the way a person would do them by hand.
+- **Proof assistants in teaching**, used to model type theories and prove their properties.
+- **A web portal** with study materials and software, suitable also for distance learning.
+- **New study materials:** updated lectures, a textbook on proof assistants, solved examples, and worksheets.
 
-The project updates the content and teaching methods of the Type Theory course, using modern software to make the subject more engaging. It develops interactive or automated visualizations of calculation steps, and uses interactive proof assistants to model type theories and formally prove their properties.
+## Results so far
 
-Planned educational outputs include a web portal, updated study materials and lectures, a new textbook on using proof assistants to teach type theories, a collection of solved examples, and laboratory worksheets.
+- [Rocq Game](/tools/rocq-game), a web environment for learning Rocq and type theory
+- Further development of [OnlineProver](/tools/onlineprover)
+- [Course portal for Type Theory](https://kurzy.kpi.fei.tuke.sk/tt/) (in Slovak)
 
-[Project details](https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov)
+![Rocq Game worlds for the Type Theory course](../../assets/tools/rocq-game-worlds.png)
+*Lectures and assignments for the Type Theory course in Rocq Game.*
+
+[Project details](https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov) · [KEGA record](https://www.portalvs.sk/en/prehlad-projektov/kega/16363)
