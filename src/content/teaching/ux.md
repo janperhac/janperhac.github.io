@@ -5,6 +5,7 @@ description: "Designing interfaces around the people who use them. Students rese
 roles: ["Lab sessions"]
 external_url: "https://kurzy.kpi.fei.tuke.sk/ux/"
 image: "../../assets/teaching/ux-process.png"
+imageDark: "../../assets/teaching/ux-process-dark.png"
 imageAlt: "User-centred design process: research, paper prototype, digital prototype, and evaluation"
 facts:
   - label: "Topics"

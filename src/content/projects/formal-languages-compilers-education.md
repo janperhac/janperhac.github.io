@@ -10,6 +10,7 @@ current: false
 tags: ["Education", "Formal Languages"]
 external_url: "https://www.portalvs.sk/en/prehlad-projektov/kega/14885"
 image: "../../assets/projects/compiler-pipeline.png"
+imageDark: "../../assets/projects/compiler-pipeline-dark.png"
 imageAlt: "Diagram of a compiler: source text, tokens, syntax tree, and target code, with the tree of x = 1 + 2 * y"
 facts:
   - label: "Programme"

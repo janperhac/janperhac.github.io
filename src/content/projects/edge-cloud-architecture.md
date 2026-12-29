@@ -10,6 +10,7 @@ current: true
 tags: ["Software Architecture", "Edge Computing", "Cloud Computing"]
 external_url: "https://kpi.fei.tuke.sk/en/projekty/evolving-architectural-knowledge-edge-cloud-continuum"
 image: "../../assets/projects/edge-cloud-continuum.png"
+imageDark: "../../assets/projects/edge-cloud-continuum-dark.png"
 imageAlt: "Diagram of the edge, mist, fog, and cloud layers supported by shared architectural patterns"
 facts:
   - label: "Programme"

@@ -10,6 +10,7 @@ current: false
 tags: ["Education", "Semantics"]
 external_url: "https://www.portalvs.sk/en/prehlad-projektov/kega/12606"
 image: "../../assets/projects/semantics-steps.png"
+imageDark: "../../assets/projects/semantics-steps-dark.png"
 imageAlt: "Diagram of a short program executed step by step with the state of its variables"
 facts:
   - label: "Programme"

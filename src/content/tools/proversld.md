@@ -4,6 +4,7 @@ description: "Interactive visualizer for teaching SLD resolution in Prolog and f
 url: "https://proversld.vercel.app/"
 paper: "https://ceur-ws.org/Vol-4311/PEG_regular_06.pdf"
 image: "../../assets/tools/proversld-tree.png"
+imageDark: "../../assets/tools/proversld-tree-dark.png"
 imageAlt: "ProverSLD with the SLD tree of a Prolog query on the left and the resolution table on the right"
 facts:
   - label: "Topics"
@@ -26,6 +27,7 @@ order: 4
 - **LaTeX export.** Code can be generated for both the tree and the table.
 
 ![ProverSLD transformation of a first-order formula into clausal form](../../assets/tools/proversld-transformation.png)
+![ProverSLD transformation of a first-order formula into clausal form](../../assets/tools/proversld-transformation-dark.png)
 *Every step of the transformation from a first-order formula to a set of clauses.*
 
 ## In teaching

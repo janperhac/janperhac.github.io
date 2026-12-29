@@ -22,4 +22,5 @@ The society was founded to bring together researchers who study proofs as object
 **Connection to my work.** Proofs are the common thread of my research and teaching, from non-classical logics and type theory to tools in which students build proofs themselves.
 
 ![Completed natural deduction proof in OnlineProver](../../assets/tools/onlineprover-proof.png)
+![Completed natural deduction proof in OnlineProver](../../assets/tools/onlineprover-proof-dark.png)
 *A proof built in [OnlineProver](/tools/onlineprover), a proof assistant for teaching that I co-develop.*

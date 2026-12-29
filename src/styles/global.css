@@ -1189,6 +1189,20 @@ a:hover,
     border-radius: 0.25rem;
 }
 
+/* Image pairs: one image for each theme. In Markdown, put the image named
+   "*-dark.*" right after the light one. */
+html[data-theme="dark"] .theme-light-only,
+html[data-theme="dark"] .prose img:has(+ img[src*="-dark."]),
+html:not([data-theme="dark"]) .theme-dark-only,
+html:not([data-theme="dark"]) .prose img[src*="-dark."] {
+    display: none;
+}
+
+/* Images without a dark variant are only slightly dimmed. */
+html[data-theme="dark"] .prose img:not([src*="-dark."]) {
+    filter: brightness(0.85);
+}
+
 .tool-detail img + em {
     display: block;
     margin-top: 0.5rem;

@@ -6,6 +6,7 @@ links:
   - label: "History"
     url: "https://logicprogramming.org/the-association-for-logic-programming/alp-history/"
 image: "../../assets/memberships/alp.png"
+imageDark: "../../assets/memberships/alp-dark.png"
 imageAlt: "Logo of the Association for Logic Programming"
 facts:
   - label: "Founded"

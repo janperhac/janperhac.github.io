@@ -38,6 +38,7 @@ The two universities shared their experience in teaching logic, type theory, and
 - **Teaching exchange.** Team members gave guest lectures at both universities.
 
 ![OnlineProver with a checked proof tree](../../assets/tools/onlineprover-proof.png)
+![OnlineProver with a checked proof tree](../../assets/tools/onlineprover-proof-dark.png)
 *A checked proof in the current version of OnlineProver.*
 
 ## Project meetings

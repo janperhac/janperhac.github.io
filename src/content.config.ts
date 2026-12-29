@@ -65,6 +65,8 @@ const teaching = defineCollection({
         roles: z.array(z.string()).default([]),
         active: z.boolean().default(true),
         image: image(),
+        /** Variant of the image for the dark theme. */
+        imageDark: image().optional(),
         imageAlt: z.string(),
         facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
         /** Set to false when the text already shows the content of the image. */
@@ -109,6 +111,8 @@ const projects = defineCollection({
         tags: z.array(z.string()).optional(),
         external_url: z.string().optional(),
         image: image(),
+        /** Variant of the image for the dark theme. */
+        imageDark: image().optional(),
         imageAlt: z.string(),
     }),
 });
@@ -123,6 +127,8 @@ const tools = defineCollection({
         slides: z.string().url().optional(),
         source: z.string().url().optional(),
         image: image(),
+        /** Variant of the image for the dark theme. */
+        imageDark: image().optional(),
         imageAlt: z.string(),
         facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
         order: z.number().int(),
@@ -137,6 +143,8 @@ const memberships = defineCollection({
         url: z.string().url(),
         links: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
         image: image(),
+        /** Variant of the image for the dark theme. */
+        imageDark: image().optional(),
         imageAlt: z.string(),
         facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
         order: z.number().int(),
@@ -149,6 +157,8 @@ const stays = defineCollection({
         title: z.string(),
         description: z.string(),
         image: image(),
+        /** Variant of the image for the dark theme. */
+        imageDark: image().optional(),
         imageAlt: z.string(),
         credits: z.array(z.object({
             subject: z.string(),

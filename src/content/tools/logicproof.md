@@ -5,6 +5,7 @@ url: "https://6ximik9.github.io/naturalDeduction/"
 paper: "https://arxiv.org/abs/2607.04321"
 source: "https://github.com/6ximik9/naturalDeduction"
 image: "../../assets/tools/logicproof-proof.png"
+imageDark: "../../assets/tools/logicproof-proof-dark.png"
 imageAlt: "LogicProof with inference rules on the left and a proof tree of contraposition on the right"
 facts:
   - label: "Topics"
@@ -27,6 +28,7 @@ order: 3
 - **LaTeX export.** Proofs can be exported as LaTeX code.
 
 ![LogicProof welcome screen with a choice of proof system, logic level, theories, and paradigm](../../assets/tools/logicproof-welcome.png)
+![LogicProof welcome screen with a choice of proof system, logic level, theories, and paradigm](../../assets/tools/logicproof-welcome-dark.png)
 *The welcome screen: proof system, logic level, paradigm, and theories.*
 
 ## In teaching

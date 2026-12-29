@@ -5,6 +5,7 @@ description: "How type systems describe programs, prevent errors, and connect pr
 roles: ["Lectures", "Lab sessions"]
 external_url: "https://kurzy.kpi.fei.tuke.sk/tt/"
 image: "../../assets/teaching/pair-swap-typing.png"
+imageDark: "../../assets/teaching/pair-swap-typing-dark.png"
 imageAlt: "Typing derivation of a function that swaps the components of a pair in the simply typed lambda calculus"
 showImage: false
 facts:
@@ -60,6 +61,7 @@ Qed.
 The lectures and exercises are complemented by materials on the Rocq Prover, from functional programming and first proofs to the metatheory of the simply typed λ-calculus. Students can practise directly in the browser with [Rocq Game](/tools/rocq-game).
 
 ![Rocq Game workspace with a proof script and the current goal](../../assets/tools/rocq-game-workspace.jpg)
+![Rocq Game workspace with a proof script and the current goal](../../assets/tools/rocq-game-workspace-dark.jpg)
 *Rocq Game organizes proof exercises into worlds and levels.*
 
 The course is being modernized within a [KEGA project on type theory education](/projects/type-theory-education), which I lead.

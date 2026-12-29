@@ -12,6 +12,7 @@ tags: ["Education", "Semantics"]
 external_url: "https://www1.risc.jku.at/projects/SemTech/"
 website: "https://www1.risc.jku.at/projects/SemTech/"
 image: "../../assets/projects/formula-evaluation.png"
+imageDark: "../../assets/projects/formula-evaluation-dark.png"
 imageAlt: "Diagram of the step-by-step evaluation of a quantified formula"
 facts:
   - label: "Programme"

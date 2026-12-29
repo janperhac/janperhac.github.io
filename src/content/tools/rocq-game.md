@@ -4,6 +4,7 @@ description: "Gamified web environment for learning the Rocq proof assistant, ty
 url: "https://rocq-game.kpi.fei.tuke.sk/"
 slides: "https://theduworkshop.github.io/ThEduWebSite/slides/ThEdu26-slides-Perh%C3%A1%C4%8D.pdf"
 image: "../../assets/tools/rocq-game-workspace.jpg"
+imageDark: "../../assets/tools/rocq-game-workspace-dark.jpg"
 imageAlt: "Rocq Game workspace with hints, theory, unlocked tactics, the proof editor, and the current proof state"
 facts:
   - label: "Topics"
@@ -28,6 +29,7 @@ order: 2
 - **Content for teachers.** Worlds are written as annotated `.v` files and converted for the application.
 
 ![Rocq Game worlds for the Type Theory course with lectures and assignments](../../assets/tools/rocq-game-worlds.png)
+![Rocq Game worlds for the Type Theory course with lectures and assignments](../../assets/tools/rocq-game-worlds-dark.png)
 *Worlds for the Type Theory course: guided lectures and independent assignments.*
 
 ## In teaching

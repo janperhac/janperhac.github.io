@@ -1,0 +1,25 @@
+---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
+
+interface Props {
+    src: ImageMetadata;
+    /** Variant for the dark theme. Without it, src is used in both themes. */
+    dark?: ImageMetadata;
+    alt: string;
+    widths: number[];
+    sizes: string;
+    class?: string;
+    loading?: "eager" | "lazy";
+}
+
+const { src, dark, class: className, loading = "lazy", ...rest } = Astro.props;
+---
+
+{/* A pair is always lazy, so that the browser downloads only the visible image. */}
+{dark ? (
+    <Image src={src} {...rest} class:list={[className, "theme-light-only"]} loading="lazy" />
+    <Image src={dark} {...rest} class:list={[className, "theme-dark-only"]} loading="lazy" />
+) : (
+    <Image src={src} {...rest} class={className} loading={loading} />
+)}

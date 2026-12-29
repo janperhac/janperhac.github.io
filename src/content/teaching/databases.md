@@ -5,6 +5,7 @@ description: "From modelling a domain to a working relational database. Students
 roles: ["Lectures", "Lab sessions"]
 external_url: "https://kurzy.kpi.fei.tuke.sk/dbs/"
 image: "../../assets/teaching/database-design.png"
+imageDark: "../../assets/teaching/database-design-dark.png"
 imageAlt: "Relational schema of students, enrolments, and courses with an SQL query over it"
 facts:
   - label: "Topics"

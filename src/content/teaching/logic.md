@@ -5,6 +5,7 @@ description: "Logical systems used in computer science, from propositional and p
 roles: ["Lectures", "Lab sessions"]
 external_url: "https://kurzy.kpi.fei.tuke.sk/lpi/"
 image: "../../assets/teaching/conjunction-proof.png"
+imageDark: "../../assets/teaching/conjunction-proof-dark.png"
 imageAlt: "Natural deduction proof that conjunction is commutative"
 showImage: false
 facts:
@@ -49,9 +50,11 @@ Read from the bottom up, the proof assumes $\varphi\Rightarrow\psi$, $\neg\psi$,
 - **Team project.** Teams of four to five students choose a problem, model it with logical rules, and solve it in Prolog.
 
 ![Completed natural deduction proof in OnlineProver](../../assets/tools/onlineprover-proof.png)
+![Completed natural deduction proof in OnlineProver](../../assets/tools/onlineprover-proof-dark.png)
 *Students build such proofs step by step in OnlineProver, which checks each of them.*
 
 ![SLD tree of a Prolog query in ProverSLD](../../assets/tools/proversld-tree.png)
+![SLD tree of a Prolog query in ProverSLD](../../assets/tools/proversld-tree-dark.png)
 *[ProverSLD](/tools/proversld) shows step by step how Prolog searches for an answer.*
 
 Student feedback from the course also helped evaluate [LogicProof](/tools/logicproof) and ProverSLD.

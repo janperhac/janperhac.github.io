@@ -10,6 +10,7 @@ current: true
 tags: ["Type Theory", "Education", "Formal Methods"]
 external_url: "https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov"
 image: "../../assets/tools/rocq-game-workspace.jpg"
+imageDark: "../../assets/tools/rocq-game-workspace-dark.jpg"
 imageAlt: "Rocq Game workspace with theory, hints, a proof editor, and the proof state"
 facts:
   - label: "Programme"
@@ -42,6 +43,7 @@ Type theory is a demanding, mostly theoretical subject. The project makes it eas
 - [Course portal for Type Theory](https://kurzy.kpi.fei.tuke.sk/tt/) (in Slovak)
 
 ![Rocq Game worlds for the Type Theory course](../../assets/tools/rocq-game-worlds.png)
+![Rocq Game worlds for the Type Theory course](../../assets/tools/rocq-game-worlds-dark.png)
 *Lectures and assignments for the Type Theory course in Rocq Game.*
 
 [Project details](https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov) · [KEGA record](https://www.portalvs.sk/en/prehlad-projektov/kega/16363)

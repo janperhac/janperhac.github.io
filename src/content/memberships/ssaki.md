@@ -6,6 +6,7 @@ links:
   - label: "Informatics conference"
     url: "https://informatics.kpi.fei.tuke.sk/"
 image: "../../assets/memberships/ssaki.png"
+imageDark: "../../assets/memberships/ssaki-dark.png"
 imageAlt: "Logo of the Slovak Society for Applied Cybernetics and Informatics"
 facts:
   - label: "Founded"

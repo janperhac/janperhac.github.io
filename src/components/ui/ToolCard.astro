@@ -1,6 +1,6 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import { Image } from "astro:assets";
+import ThemedImage from "./ThemedImage.astro";
 import { withBase } from "../../utils/urls";
 import ToolLinks from "./ToolLinks.astro";
 
@@ -9,13 +9,13 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { title, description, image, imageAlt } = entry.data;
+const { title, description, image, imageDark, imageAlt } = entry.data;
 const href = withBase(`/tools/${entry.id}`);
 ---
 
 <article class="tool-card">
     <a href={href} tabindex="-1" aria-hidden="true">
-        <Image src={image} alt={imageAlt} widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 400px" class="tool-shot" />
+        <ThemedImage src={image} dark={imageDark} alt={imageAlt} widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 400px" class="tool-shot" />
     </a>
     <div>
         <h2 class="card-title"><a href={href}>{title}</a></h2>

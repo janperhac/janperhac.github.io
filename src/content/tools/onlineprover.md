@@ -4,6 +4,7 @@ description: "Interactive proof assistant for learning natural deduction in prop
 url: "https://onlineprover.kpi.fei.tuke.sk/"
 paper: "https://arxiv.org/abs/2505.05987"
 image: "../../assets/tools/onlineprover-proof.png"
+imageDark: "../../assets/tools/onlineprover-proof-dark.png"
 imageAlt: "OnlineProver workspace with a checked proof tree of (A ∧ B) → (B ∧ A) and the message that the proof is correct"
 facts:
   - label: "Topics"
@@ -26,6 +27,7 @@ order: 1
 - **No account needed.** Drafts and progress stay in the browser.
 
 ![OnlineProver exercise catalogue for propositional logic with three worlds](../../assets/tools/onlineprover-worlds.png)
+![OnlineProver exercise catalogue for propositional logic with three worlds](../../assets/tools/onlineprover-worlds-dark.png)
 *Exercises in propositional logic, organised into three worlds.*
 
 ## In teaching
