@@ -5,9 +5,9 @@ description: "Developing and validating a structural health monitoring methodolo
 role: "Principal Investigator"
 roleNote: "from 1 January 2027"
 grant: "APVV-23-0196"
-period: "2025–2028"
+period: "2024–2028"
 category: "principal-investigator"
-startYear: 2025
+startYear: 2024
 current: true
 tags: ["Structural Health Monitoring", "Bridges", "Artificial Intelligence"]
 external_url: "https://evpres.github.io/"
@@ -20,7 +20,7 @@ facts:
   - label: "Grant"
     value: "APVV-23-0196"
   - label: "Duration"
-    value: "1 September 2025 – 30 June 2028"
+    value: "September 2024 – June 2028"
   - label: "My role"
     value: "Principal Investigator from 1 January 2027; Researcher until 31 December 2026"
   - label: "Partners"

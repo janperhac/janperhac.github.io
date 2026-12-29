@@ -92,7 +92,7 @@ A complete list is on the [Publications](/publications) page.
 
 ### Research Projects: Principal Investigator and Management Roles
 
-**09/2025–06/2028** · [Evaluation of Prestressing Forces in Prestressed Concrete Bridges (EvPres)](https://evpres.github.io/), APVV-23-0196. Principal Investigator from 1 January 2027, previously Researcher.
+**09/2024–06/2028** · [Evaluation of Prestressing Forces in Prestressed Concrete Bridges (EvPres)](https://evpres.github.io/), APVV-23-0196. Principal Investigator from 1 January 2027, previously Researcher.
 
 **2025–2027** · [Modern Approaches in Educating IT Professionals in the Field of Type Theory](https://kpi.fei.tuke.sk/en/projekty/moderne-pristupy-vo-vzdelavani-it-odbornikov-v-oblasti-teorie-typov), KEGA 052TUKE-4/2025. Principal Investigator.
 

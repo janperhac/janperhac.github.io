@@ -32,3 +32,5 @@ Tool descriptions and facts come from the tools' own About and documentation pag
 Project titles, dates, and descriptions follow the project websites (EvPres, OnlineProver, EuroProofNet, SemTech), the TUKE department pages, the KEGA records on portalvs.sk, the COST database, and the TAIPO paper. Ján Perháč confirmed that he is Principal Investigator of EvPres from 1 January 2027. Photos come from the EvPres, OnlineProver, and EuroProofNet websites, and the TAIPO screenshot from the paper. The edge-to-cloud, compiler, semantics, and formula diagrams were drawn for this site.
 
 Membership descriptions come from the CV and the websites of The Proof Society, the Association for Logic Programming, the Prolog Education Group, SSAKI, and the Informatics conference, checked on 29 December 2026. The logos belong to these organisations; they were only placed on plain backgrounds.
+
+Ján Perháč confirmed that EvPres started in 2024; the project website gives September 2024. The CV and the department page list September 2025.
