@@ -50,7 +50,7 @@ export const PAGES: PagesConfig = {
     },
     teaching: {
         title: "Teaching",
-        subtitle: "Academic courses and educational materials.",
+        subtitle: "University courses, teaching tools, and thesis supervision.",
         description: "Courses taught by Ján Perháč at the Technical University of Košice: Type Theory, Logic for Informaticians, Database Systems, and User Interfaces and User Experience.",
         isActive: true,
     },

@@ -36,3 +36,5 @@ Membership descriptions come from the CV and the websites of The Proof Society, 
 Ján Perháč confirmed that EvPres started in 2024; the project website gives September 2024. The CV and the department page list September 2025.
 
 Research stays follow the CV, the EvPres and OnlineProver news pages, and the Budapest Type Theory Seminar page. The OnlineProver news page gives different dates for the June 2024 stay in Oslo (29 May to 9 October 2024); the CV dates (1–9 June 2024) are used. The UDERIF forum in Da Nang was a meeting, not a stay, and is listed only in the CV. University photos come from Wikimedia Commons under the licences listed under Photo credits on the page; they were resized and are cropped for display.
+
+Course descriptions, outlines, and project formats come from the course websites at kurzy.kpi.fei.tuke.sk, checked on 29 December 2026; textbooks, supervision counts, and guest lectures come from the CV. The typing derivation, database, and UX diagrams were drawn for this site.

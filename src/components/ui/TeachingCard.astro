@@ -1,57 +1,29 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import Icon from "./Icon.astro";
+import { Image } from "astro:assets";
+import { withBase } from "../../utils/urls";
+import TeachingRoles from "./TeachingRoles.astro";
 
 interface Props {
     entry: CollectionEntry<"teaching">;
 }
 
 const { id, data } = Astro.props.entry;
-const { title, institution, description, roles, periods, external_url } = data;
+const { title, description, roles, periods, external_url, image, imageAlt } = data;
+const href = withBase(`/teaching/${id}`);
 ---
 
-<article class="teaching-card">
-    <h3 class="card-title">
-        {external_url ? <a href={external_url} target="_blank" rel="noopener noreferrer">{title}</a> : title}
-    </h3>
-    <p class="teaching-institution"><Icon name="Institution" size={18} /> {institution}</p>
-    <ul class="badge-list">
-        {roles.map((role) => (
-            <li class={`badge ${role === "Lectures" ? "badge-journal" : "badge-conference"}`}>{role}</li>
-        ))}
-    </ul>
-    {description && <div data-description>
-        <p class="card-text" id={`description-${id}`}>{description}</p>
-        <button type="button" class="read-more" aria-expanded="false" aria-controls={`description-${id}`} aria-label={`Read more about ${title}`} hidden>Read more</button>
-    </div>}
-    {periods.length > 0 && (
-        <div>
-            <h4 class="body-sm font-semibold">Teaching periods</h4>
-            <ul class="badge-list">{periods.map((period) => <li class="badge">{period}</li>)}</ul>
+<article class="tool-card">
+    <a href={href} tabindex="-1" aria-hidden="true">
+        <Image src={image} alt={imageAlt} widths={[400, 800, 1200]} sizes="(max-width: 640px) 100vw, 400px" class="tool-shot tool-shot-cropped" />
+    </a>
+    <div>
+        <h3 class="card-title"><a href={href}>{title}</a></h3>
+        <TeachingRoles roles={roles} periods={periods} />
+        <p class="card-text">{description}</p>
+        <div class="card-actions">
+            {external_url && <a class="btn btn-sm" href={external_url} target="_blank" rel="noopener noreferrer" aria-label={`Course website: ${title}`}>Course website</a>}
+            <a class="btn btn-sm" href={href} aria-label={`Details: ${title}`}>Details</a>
         </div>
-    )}
+    </div>
 </article>
-
-<script>
-    // Collapse only descriptions that overflow the clamp; without JavaScript they stay open.
-    document.addEventListener("astro:page-load", () => {
-        document.querySelectorAll<HTMLElement>("[data-description]").forEach((wrapper) => {
-            const text = wrapper.querySelector("p");
-            const button = wrapper.querySelector("button");
-            if (!text || !button || !button.hidden) return;
-
-            text.classList.add("is-clamped");
-            if (text.scrollHeight <= text.clientHeight) {
-                text.classList.remove("is-clamped");
-                return;
-            }
-            button.hidden = false;
-            button.addEventListener("click", () => {
-                const expanded = !text.classList.toggle("is-clamped");
-                button.setAttribute("aria-expanded", String(expanded));
-                button.textContent = expanded ? "Read less" : "Read more";
-                button.removeAttribute("aria-label");
-            });
-        });
-    });
-</script>

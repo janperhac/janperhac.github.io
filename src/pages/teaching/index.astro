@@ -1,5 +1,5 @@
 ---
-import { getCollection } from "astro:content";
+import { getCollection, getEntry, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TeachingCard from "../../components/ui/TeachingCard.astro";
 import { PAGES } from "../../config";
@@ -8,10 +8,12 @@ if (PAGES.teaching.isActive === false) {
     return Astro.redirect("/404");
 }
 
-const courses = await getCollection("teaching");
+const courses = (await getCollection("teaching")).sort((a, b) => a.data.order - b.data.order);
+const overview = await getEntry("teachingOverview", "teaching");
+const Overview = overview && (await render(overview)).Content;
 const groups = [
-    { title: "Currently involved", items: courses.filter((course) => course.data.active) },
-    { title: "Previously involved", items: courses.filter((course) => !course.data.active) },
+    { title: "Courses", items: courses.filter((course) => course.data.active) },
+    { title: "Previous courses", items: courses.filter((course) => !course.data.active) },
 ].filter(({ items }) => items.length > 0);
 ---
 
@@ -24,7 +26,9 @@ const groups = [
     {groups.map(({ title, items }) => (
         <section class="section">
             <h2 class="section-title">{title}</h2>
-            <div class="teaching-grid">{items.map((entry) => <TeachingCard entry={entry} />)}</div>
+            <div>{items.map((entry) => <TeachingCard entry={entry} />)}</div>
         </section>
     ))}
+
+    {Overview && <div class="prose"><Overview /></div>}
 </BaseLayout>

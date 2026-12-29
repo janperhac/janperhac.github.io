@@ -767,14 +767,12 @@ a:hover,
     text-decoration: underline;
 }
 
-.year-items .card-title,
-.teaching-card .card-title {
+.year-items .card-title {
     font-size: 1.05rem;
     margin-bottom: 0.35rem;
 }
 
-.year-items .card-title:not(:has(a)):hover,
-.teaching-card .card-title:not(:has(a)):hover {
+.year-items .card-title:not(:has(a)):hover {
     color: var(--foreground);
     text-decoration: none;
 }
@@ -928,41 +926,6 @@ a:hover,
 .year-group[hidden],
 .card[hidden] {
     display: none;
-}
-
-/* Teaching */
-.teaching-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
-    gap: 1rem;
-}
-
-.teaching-card {
-    padding: 1.25rem;
-    border: 1px solid var(--border);
-    border-radius: 0.5rem;
-}
-
-.teaching-institution {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-size: 0.85rem;
-}
-
-.is-clamped {
-    display: -webkit-box;
-    -webkit-line-clamp: 4;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
-}
-
-.read-more {
-    margin-top: 0.25rem;
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--accent);
-    cursor: pointer;
 }
 
 /* CV */
@@ -1274,4 +1237,11 @@ a:hover,
 .tool-shot-cropped {
     aspect-ratio: 16 / 9;
     object-fit: cover;
+}
+
+/* Wide formulas scroll inside their own box */
+.prose .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 0.5rem 0;
 }

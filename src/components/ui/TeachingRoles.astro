@@ -1,0 +1,15 @@
+---
+interface Props {
+    roles: string[];
+    periods?: string[];
+}
+
+const { roles, periods = [] } = Astro.props;
+---
+
+<ul class="badge-list">
+    {roles.map((role) => (
+        <li class={`badge ${role === "Lectures" ? "badge-journal" : "badge-conference"}`}>{role}</li>
+    ))}
+    {periods.map((period) => <li class="badge">{period}</li>)}
+</ul>

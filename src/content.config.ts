@@ -56,7 +56,7 @@ const posts = defineCollection({
 
 const teaching = defineCollection({
     loader: glob({ pattern: "**/*.md", base: "./src/content/teaching" }),
-    schema: z.object({
+    schema: ({ image }) => z.object({
         title: z.string(),
         institution: z.string().optional(),
         description: z.string().optional(),
@@ -64,8 +64,20 @@ const teaching = defineCollection({
         external_url: z.string().url().optional(),
         roles: z.array(z.string()).default([]),
         active: z.boolean().default(true),
+        image: image(),
+        imageAlt: z.string(),
+        facts: z.array(z.object({ label: z.string(), value: z.string() })).default([]),
+        /** Set to false when the text already shows the content of the image. */
+        showImage: z.boolean().default(true),
+        order: z.number().int(),
         periods: z.array(z.string()).default([]),
     }),
+});
+
+/** Text below the course list on the Teaching page. */
+const teachingOverview = defineCollection({
+    loader: glob({ pattern: "teaching.md", base: "./src/content" }),
+    schema: z.object({ title: z.string() }),
 });
 
 const bio = defineCollection({
@@ -184,4 +196,5 @@ export const collections = {
     'stays': stays,
     'cv': cv,
     'teaching': teaching,
+    'teachingOverview': teachingOverview,
 };
