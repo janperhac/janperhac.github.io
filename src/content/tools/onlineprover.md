@@ -13,7 +13,7 @@ facts:
   - label: "Developers"
     value: "Ján Perháč, Joachim Tilsted Kristensen, Lars Tveito, Michael Kirkedal Thomsen"
   - label: "Support"
-    value: "EEA and Norway Grants, FBR-PDI-025 (2023–2024)"
+    value: "KEGA 052TUKE-4/2025 (2025–2027); EEA and Norway Grants, FBR-PDI-025 (2023–2024)"
 order: 1
 ---
 
