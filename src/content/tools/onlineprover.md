@@ -11,7 +11,7 @@ facts:
   - label: "Used at"
     value: "Technical University of Košice, University of Oslo, IT University of Copenhagen"
   - label: "Developers"
-    value: "Joachim Tilsted Kristensen, Lars Tveito, Ján Perháč, Michael Kirkedal Thomsen"
+    value: "Ján Perháč, Joachim Tilsted Kristensen, Lars Tveito, Michael Kirkedal Thomsen"
   - label: "Support"
     value: "EEA and Norway Grants, FBR-PDI-025 (2023–2024)"
 order: 1
